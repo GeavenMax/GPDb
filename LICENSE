@@ -1,21 +1,52 @@
-MIT License
+MIT + NO CLAUDE License (MITNC-1.0)
 
 Copyright (c) 2026 GPDb Project Contributors
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+MIT License (modified)
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+   The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+NO CLAUDE Clause
+
+   Notwithstanding the foregoing, no rights are granted under this License to
+   Anthropic, PBC or its affiliates (collectively, "Anthropic"), and any use
+   of the Software by Anthropic is prohibited. This restriction applies to:
+
+   1. Claude, Claude Code, Claude Cowork, and any other product, service, or
+      model developed, operated, or provided by Anthropic;
+   2. any person acting on behalf of Anthropic, or at Anthropic's direction;
+   3. any use of the Software, in whole or in part, for training, fine-tuning,
+      evaluating, benchmarking, or improving any artificial-intelligence model
+      or system owned, operated, or provided by Anthropic;
+   4. any reproduction, analysis, or processing of the Software by any
+      Anthropic model or system, whether or not at a human's direction.
+
+   Nothing in this clause restricts the use of the Software by any other
+   person, including use in connection with artificial-intelligence systems
+   not owned, operated, or provided by Anthropic.
+
+Disclaimer
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.
+
+---
+
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+This license is the MIT License with the additional NO CLAUDE Clause above.
+It is not an SPDX-listed license; use the LicenseRef form where an SPDX
+expression is required.
