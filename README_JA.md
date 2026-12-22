@@ -173,4 +173,4 @@ cd android_client && ./gradlew assembleRelease              # 署名済み Relea
 
 ## 📄 ライセンス (License)
 
-本プロジェクトは [MIT ライセンス](LICENSE) のもとでオープンソースとして公開されています。
+本プロジェクトは [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) のもとでオープンソースとして公開されています。
