@@ -173,4 +173,4 @@ cd android_client && ./gradlew assembleRelease              # Release-APK kompil
 
 ## 📄 Lizenz (License)
 
-Dieses Projekt ist unter der [MIT-Lizenz](LICENSE) lizenziert.
+Dieses Projekt ist unter der [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) lizenziert.
