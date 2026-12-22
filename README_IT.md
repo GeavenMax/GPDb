@@ -173,4 +173,4 @@ cd android_client && ./gradlew assembleRelease              # Compilazione dell'
 
 ## 📄 Licenza (License)
 
-Questo progetto è rilasciato sotto licenza [MIT](LICENSE).
+Questo progetto è rilasciato sotto licenza [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
