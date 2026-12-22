@@ -173,4 +173,4 @@ cd android_client && ./gradlew assembleRelease              # 编译签名 Relea
 
 ## 📄 开源许可证 (License)
 
-本项目采用 [MIT 许可证](LICENSE) 开源。
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 开源。
