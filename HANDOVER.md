@@ -42,7 +42,6 @@
    但**并发拉到 24 并持续几小时，站点会开始拒绝连接**（`ssl.SSLEOFError:
    UNEXPECTED_EOF_WHILE_READING`）——而且**一行数据都不会写**。停掉之后封锁立刻解除。
    所以：**同时只跑一个重活**，别开两个终端一起刮。
-9. **提交信息结尾加** `Co-Authored-By: Claude Code <noreply@anthropic.com>`。
 
 ---
 
