@@ -15,23 +15,12 @@
        * Must stay in sync with src/utils/theme.ts (same keys, same resolution, same
        * DEFAULT_STYLE fallback); this copy exists only because it cannot import.
        *
-       * The two-key migration below mirrors migrateLegacyPrefs() in
-       * src/utils/prefs.ts, which carries every preference over from its GPDb+ name.
-       * These two have to happen *here* rather than there: doing them after the bundle
-       * loads would paint the frame this script exists to get right.
+       * No legacy-key migration happens here any more. The keys below are the final ones,
+       * and the migration pair used to name the same key on both sides — which made this
+       * script remove `gpdb_theme` / `gpdb_theme_style` on every single load, so the theme
+       * choice was back to the default before Vue had a chance to read it.
        */
       (function () {
-        try {
-          [['gpdb_theme', 'gpdb_theme'], ['gpdb_theme_style', 'gpdb_theme_style']].forEach(function (pair) {
-            if (localStorage.getItem(pair[0]) === null) {
-              var previous = localStorage.getItem(pair[1]);
-              if (previous !== null) localStorage.setItem(pair[0], previous);
-            }
-            localStorage.removeItem(pair[1]);
-          });
-        } catch (e) {
-          /* storage blocked: fall through to the defaults below */
-        }
         var choice = localStorage.getItem('gpdb_theme') || 'auto';
         var style, scheme;
         if (choice === 'auto') {
