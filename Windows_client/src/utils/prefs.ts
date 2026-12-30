@@ -6,11 +6,16 @@
  * and a miss is invisible: the preference silently resets, and the user concludes the
  * app forgot their settings. Naming them here makes the rename a single edit.
  *
- * The `gpdb_` prefix replaced `gpdb_` when the client was renamed from GPDb+ to GPDb.
- * `migrate()` below carries old values over; it runs as a side effect of importing this
- * module, so any module that reads a preference is guaranteed to see migrated values —
- * theme.ts reads localStorage at module scope, before any function could be called, and
- * this is what makes that safe.
+ * The `gpdb_` prefix replaced the old GPDb+ prefix when the client was renamed. `migrate()`
+ * below carries old values over; it runs as a side effect of importing this module, so any
+ * module that reads a preference is guaranteed to see migrated values — theme.ts reads
+ * localStorage at module scope, before any function could be called, and this is what
+ * makes that safe.
+ *
+ * A migration pair whose two names are identical means "nothing to carry over" and must
+ * be *skipped entirely*: the old code removed `from` unconditionally, so a pair naming the
+ * same key on both sides deleted the value it had just read — the app forgot every
+ * preference on the next launch.
  *
  * index.html keeps its own two-key copy of the migration for `theme`/`themeStyle` only:
  * it paints before the bundle loads and cannot import. See the comment there.
@@ -76,6 +81,8 @@ export function migrateLegacyPrefs(): void {
     for (const name of Object.keys(PREFS) as PrefName[]) {
       const to = PREFS[name];
       const from = LEGACY[name];
+      // No legacy key to read from: touching either side here would erase the setting.
+      if (!from || from === to) continue;
       if (localStorage.getItem(to) === null) {
         const previous = localStorage.getItem(from);
         if (previous !== null) localStorage.setItem(to, previous);
